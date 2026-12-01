@@ -1,0 +1,24 @@
+[package]
+name = "aoc"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "aoc/lib.rs"
+
+[dependencies]
+
+# `cargo scaffold <day>` / `cargo input <day>`, see .cargo/config.toml
+[[bin]]
+name = "cli"
+path = "cli/main.rs"
+
+# days are appended below by `cargo scaffold <day>`
+
+[[bin]]
+name = "day01"
+path = "day01/main.rs"
+
+[[bin]]
+name = "day02"
+path = "day02/main.rs"

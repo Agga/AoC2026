@@ -1,0 +1,7 @@
+[alias]
+# cargo scaffold 2  -> creates day02/main.rs, registers it in Cargo.toml, downloads the input
+scaffold = "run -q --bin cli -- new"
+# cargo input 2     -> (re)downloads inputs/day02.txt
+input = "run -q --bin cli -- fetch"
+# cargo solve day02 -> runs a day in release mode
+solve = "run --release --bin"
