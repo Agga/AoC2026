@@ -75,35 +75,6 @@ impl<T> Grid<T> {
             self.data[index].1 = value;
         }
     }
-
-    // pub fn iter_mut(&mut self) -> GridIter<std::slice::IterMut<'_, T>>
-    // {
-    //
-    // }
-
-    // pub fn new(width: i32, height: i32, data: Vec<T>) -> Self {
-    //     Grid {
-    //         width,
-    //         height,
-    //         data,
-    //     }
-    // }
-    //
-
-    //
-    // pub fn contains(&self, pos: &Vec2) -> bool {
-    //     self.index_for(pos).is_some()
-    // }
-    //
-
-    //
-    // pub fn value_for_checked(&self, pos: &Vec2) -> &T {
-    //     if let Some(index) = self.index_for(pos) {
-    //         return &self.data[index];
-    //     }
-    //     panic!("check position first via contains");
-    // }
-    //
 }
 
 impl<T> std::fmt::Debug for Grid<T>
